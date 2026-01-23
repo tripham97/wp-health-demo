@@ -1,0 +1,48 @@
+[21-Jan-2026 06:57:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_post_types() in /var/www/html/wp-content/themes/nutex-custom/functions.php:26
+Stack trace:
+#0 /var/www/html/wp-includes/class-wp-hook.php(341): nutex_register_post_types('')
+#1 /var/www/html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#2 /var/www/html/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /var/www/html/wp-settings.php(742): do_action('init')
+#4 /var/www/html/wp-config.php(141): require_once('/var/www/html/w...')
+#5 /var/www/html/wp-load.php(50): require_once('/var/www/html/w...')
+#6 /var/www/html/wp-admin/admin.php(35): require_once('/var/www/html/w...')
+#7 /var/www/html/wp-admin/themes.php(10): require_once('/var/www/html/w...')
+#8 {main}
+  thrown in /var/www/html/wp-content/themes/nutex-custom/functions.php on line 26
+[21-Jan-2026 06:57:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_post_types() in /var/www/html/wp-content/themes/nutex-custom/functions.php:26
+Stack trace:
+#0 /var/www/html/wp-includes/class-wp-hook.php(341): nutex_register_post_types('')
+#1 /var/www/html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#2 /var/www/html/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /var/www/html/wp-settings.php(742): do_action('init')
+#4 /var/www/html/wp-config.php(141): require_once('/var/www/html/w...')
+#5 /var/www/html/wp-load.php(50): require_once('/var/www/html/w...')
+#6 /var/www/html/wp-admin/admin.php(35): require_once('/var/www/html/w...')
+#7 /var/www/html/wp-admin/index.php(10): require_once('/var/www/html/w...')
+#8 {main}
+  thrown in /var/www/html/wp-content/themes/nutex-custom/functions.php on line 26
+[21-Jan-2026 06:57:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_post_types() in /var/www/html/wp-content/themes/nutex-custom/functions.php:26
+Stack trace:
+#0 /var/www/html/wp-includes/class-wp-hook.php(341): nutex_register_post_types('')
+#1 /var/www/html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#2 /var/www/html/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /var/www/html/wp-settings.php(742): do_action('init')
+#4 /var/www/html/wp-config.php(141): require_once('/var/www/html/w...')
+#5 /var/www/html/wp-load.php(50): require_once('/var/www/html/w...')
+#6 /var/www/html/wp-admin/admin.php(35): require_once('/var/www/html/w...')
+#7 /var/www/html/wp-admin/options-reading.php(10): require_once('/var/www/html/w...')
+#8 {main}
+  thrown in /var/www/html/wp-content/themes/nutex-custom/functions.php on line 26
+[21-Jan-2026 06:58:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_post_types() in /var/www/html/wp-content/themes/nutex-custom/functions.php:26
+Stack trace:
+#0 /var/www/html/wp-includes/class-wp-hook.php(341): nutex_register_post_types('')
+#1 /var/www/html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#2 /var/www/html/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /var/www/html/wp-settings.php(742): do_action('init')
+#4 /var/www/html/wp-config.php(141): require_once('/var/www/html/w...')
+#5 /var/www/html/wp-load.php(50): require_once('/var/www/html/w...')
+#6 /var/www/html/wp-admin/admin.php(35): require_once('/var/www/html/w...')
+#7 /var/www/html/wp-admin/index.php(10): require_once('/var/www/html/w...')
+#8 {main}
+  thrown in /var/www/html/wp-content/themes/nutex-custom/functions.php on line 26
