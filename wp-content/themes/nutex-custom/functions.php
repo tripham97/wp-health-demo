@@ -32,7 +32,7 @@ function nutex_register_post_types() {
 add_action('init', 'nutex_register_post_types');
 
 
-//prevent duplicate event
+//add canonical tag
 function nutex_add_caconical_tag() {
     if (is_singular()) {
         echo '<link rel="canonical" href="' . esc_url(get_permalink()) . '" />' . "\n";
@@ -41,7 +41,7 @@ function nutex_add_caconical_tag() {
 add_action('wp_head', 'nutex_add_caconical_tag', 1);
 
 
-//Meta Title
+//Dynamic Meta Title
 function nutex_meta_tags() {
     if (is_front_page()) {
         $title = get_bloginfo('name').' | Technical SEO & Performance Demo';
@@ -59,7 +59,7 @@ function nutex_meta_tags() {
 add_action('wp_head', 'nutex_meta_tags');
 
 
-//Healthcare Relevant Schema
+//Healthcare Relevant Schema (JSON-LD Schema)
 function nutex_medical_schema() {
     if (!is_front_page()) return;
 
@@ -119,4 +119,20 @@ function nutex_cleanup_assets() {
 }
 add_action('wp_enqueue_scripts', 'nutex_cleanup_assets', 100);
 
-// Remove unused WP Asset
+/**
+ * Disable XML-RPC
+ */
+add_filter('xmlrpc_enabled', '__return_false');
+
+/**
+ * Remove WordPress version
+ */
+remove_action('wp_head', 'wp_generator');
+
+
+/**
+ * Example nonce generation
+ */
+function nutex_get_nonce() {
+    return wp_create_nonce('nutex_secure_action');
+}

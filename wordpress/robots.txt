@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Sitemap: http://localhost:8080/?sitemap=1
