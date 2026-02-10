@@ -24,7 +24,22 @@ I built this project after applying to a Web Developer role at Nutex Health to d
 - Custom admin plugin for site health visibility
 
 ## Validation
-Screenshots of Lighthouse audits, schema validation, and admin tooling are included in `docs/screenshots`.
+Screenshots of Lighthouse audits, schema validation, and admin tooling are included in `artifacts/proof`.
+
+### Lighthouse Performance
+![Lighthouse Performance](artifacts/proof/lighthouse-performance.png)
+
+### Lighthouse SEO
+![Lighthouse SEO](artifacts/proof/lighthouse-seo.png)
+
+### Schema Validation
+![Schema Validation](artifacts/proof/schema-validation.png)
+
+### Admin Plugin List
+![Admin Plugin](artifacts/proof/admin-plugin.png)
+
+### SEO Health Monitor Admin Page
+![SEO Health Monitor](artifacts/proof/admin-seo-health.png)
 
 ## Notes
 Search engine indexing is intentionally disabled to reflect a staging environment.
